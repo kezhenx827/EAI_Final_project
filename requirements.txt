@@ -1,0 +1,6 @@
+opencv-python
+pyautogui
+ultralytics
+pandas 
+omegaconf 
+tqdm          

@@ -1,0 +1,14 @@
+dataset:
+  dataset_annotations: annotations   # Path to annotations
+  dataset_folder: Dataset/Training  # Path to images
+  phases: [train, val, test] # names of annotation directories
+  targets:
+    - dislike
+    - fist
+    - like
+    - ok
+    - one
+    - no_gesture
+
+
+    
